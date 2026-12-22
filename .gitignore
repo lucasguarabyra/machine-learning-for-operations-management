@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+bronze/
+silver/
+gold/
+*predictions.csv
+exercises/data/*titanic.csv
+exercises/data/covid.csv
+exercises/data/mall_customers.csv
+exercises/data/whr_2023.csv
